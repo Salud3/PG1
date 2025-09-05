@@ -98,7 +98,7 @@ Material:
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _LiquidAmount: 0.67
+    - _LiquidAmount: 0.95
     - _Metallic: 0
     - _MidAmount: 0.2
     - _OcclusionStrength: 1
